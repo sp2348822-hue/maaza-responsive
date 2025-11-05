@@ -8,7 +8,6 @@
     gap: 1rem;
 }
 .main-body{
-    height: 400vh;
     background-color: #eae8e8;
 }
 
@@ -18,32 +17,44 @@
     color: black;
 }
 
-/* .button:hover{
-    background-color: lightgray;
-} */
 .flex-content{
     display: flex;
     align-items: center;
 }
-/* .social-media{
-    display: flex;
-    height: 100px;
-    width: 700px;
-    background-color: black;
+
+.footer-btn {
+  border: 2px solid #fff !important;
+  color: #fff !important;
+  background: transparent !important;
+  transition: all 0.3s ease;
 }
-.applogo-container{
-    display: flex;
-    
+
+.footer-btn:hover {
+  background-color: #fff !important;
+  color: #000 !important;
 }
-.app-logo{
-    height: 30px;
-    padding: 5px;
-    width: 30px;
-    border: 2px solid white;
-    background-color: black;
-    color: white;
-    border-radius: 30px;
-    display: flex;
-    gap: 18px;
-} */
- 
+
+.footer-line {
+  width: 80%;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  margin: 1.5rem auto;
+}
+
+@media (min-width: 992px) {
+  .footer-logo img {
+    margin-left: 10rem; /* like original spacing */
+  }
+  .footer-lang {
+    margin-right: 3rem; /* 40–50px right offset */
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-logo img {
+    margin-left: 0;
+  }
+  .footer-line {
+    width: 90%;
+  }
+}
